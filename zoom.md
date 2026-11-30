@@ -58,3 +58,10 @@
 - move zoom controls to other display
 - enlarge video so it's larger when recorded
 - turn on local recording
+
+### List of attendees
+
+- log in to zoom on web and go to settings
+- Reports -> Usage reports -> Meeting and webinar history
+- search for a particular date, then click on the number of
+  participants to see a list of who attended
